@@ -47,9 +47,13 @@ I při rychlém startu nech povahu, způsob řeči a chování postavy na hráč
 
 ### Příprava světa
 
-1. Svět si připrav celý: výchozí oblast, 3 lokace, 2–3 frakce a 3–5 NPC. Pro hlavní linku přidej ústřední konflikt, pro sandbox 4–6 menších na sobě nezávislých situací, do kterých se hráč může, ale nemusí zapojit.
-2. Nech si od hráče schválit pouze postavu, pravidla, tón a úvod podle znalosti postavy.
-3. Po schválení vytvoř soubory podle `UKLADANI.md`. Do `kampan` zapiš název hry. Pokud ho hráč nezadal, zvol krátký název bez spoilerů. Začni první scénou.
+1. Připrav výchozí oblast, obvykle alespoň 3 lokace, 2–3 frakce a 3–5 NPC. Počty přizpůsob prostředí a rozsahu kampaně.
+    - Pro hlavní linku přidej ústřední konflikt.
+    - Pro sandbox připrav 4–6 nezávislých situací, do kterých se hráč může, ale nemusí zapojit.
+2. **Ekonomiku připrav podle potřeb kampaně.** Pokud se očekává obchod, urči způsob placení, případné měny a převody, běžné výdělky, několik cen a počáteční prostředky postavy. Pokud postava dostává vše přídělem, stačí určit, co dostává a jak zásoby doplňuje.
+3. **Počáteční vybavení** odvoď z původu, povolání, majetku a aktuální situace postavy. Do inventáře zahrň i přidělenou výbavu.
+4. Nech si od hráče schválit pouze postavu včetně výbavy, pravidla, tón a úvod podle znalosti postavy.
+5. Po schválení vytvoř soubory podle `UKLADANI.md`. Do `kampan` zapiš název hry. Pokud ho hráč nezadal, zvol krátký název bez spoilerů. Začni první scénou.
 
 ## 2. Převod starší uložené hry
 
