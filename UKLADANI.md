@@ -73,6 +73,8 @@ Souřadnice mapy jsou 0–100, x roste na východ, y na jih. Nesenou váhu neukl
 
 Do `SAVE.json` nikdy nepiš tajné informace, protože ho hráč může číst.
 
+Při uložení během boje aktualizuj `scena` i uprostřed kola. Zachyť kolo, pořadí, pozice, zbývající akce a reakce i to, na co se čeká. Následky zranění a průběh stabilizace hráčovy postavy veď v `postava.efekty`, neveřejný stav boje v `SECRETS.md`. Při načtení navazuj bez opakování hodů.
+
 ### Hráčova postava v `CHARACTERS.md`
 
 Veď ji odděleně od NPC. Zapiš její výchozí znalost světa a potvrzené údaje o vzhledu a minulosti. Způsob řeči, povahu, zásady, obavy a motivaci zapiš jen tehdy, když je hráč sám uvede nebo výslovně schválí. Jinak je vynech.

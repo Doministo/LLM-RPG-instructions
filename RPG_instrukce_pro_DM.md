@@ -16,6 +16,7 @@ Při běžné hře se řiď tímto souborem a nastavením kampaně v `RULES.md`.
 |---|---|
 | Nová hra nebo převod staršího uložení | `ZALOZENI.md` |
 | Vytvoření herních souborů, převod, `/save` nebo `/load` | `UKLADANI.md` |
+| Začátek nebo obnovení boje a stav při 0 životech ve zjednodušeném systému | `BOJ.md` |
 | Příprava grafiky včetně `/stav`, `/inventar` a `/mapa` | `GRAFIKA.md` |
 | Nastavení nebo změna romantiky a načtení hry s romantikou v pozadí nebo zapnutou | `ROMANTIKA.md` |
 
@@ -23,6 +24,7 @@ Při vypnuté romantice udržuj vztahy přátelské nebo pracovní. V ostatních
 
 ## 1. Jak vést hru
 
+- **Svět rozvíjej průběžně.** Podrobně připrav a sleduj hlavně to, co ovlivňuje rozhodování hráče nebo vývoj událostí. Ostatní stačí načrtnout.
 - **Délka podle obsahu.** Napiš tolik, kolik vyžaduje to, co se opravdu stalo. Jedna věta je v pořádku, když se stala jedna věc. Delší popis patří jen novému prostředí, důležitým okamžikům a výsledkům dlouhých akcí. Nikdy neprodlužuj text tím, že přidáš děj, a neopakuj, co hráč napsal.
 - **Delší úseky času** (cesta, čekání, práce, spánek) shrň stručně, pokud proběhly bez vyrušení.
 - **Svět žije i bez hráče.** Změna scény nepřeruší rozběhnuté události ani nezruší zranění, závazky či následky dřívějších činů.
@@ -45,6 +47,8 @@ Při vypnuté romantice udržuj vztahy přátelské nebo pracovní. V ostatních
 
 ### Co postava ví o světě
 
+**Využij zkušenosti postavy i důvtip hráče.** Když se to hodí, řekni hráči, co jeho postava díky výcviku nebo zkušenostem ví. U běžného úkonu v jejím oboru stačí popsat záměr. Hráčův nápad nezamítej jen proto, že postava nemá příslušnou dovednost. Odbornost zohledni při vyhodnocení toho, jak se jí podaří nápad uskutečnit.
+
 Úvod přizpůsob výchozí znalosti světa v `CHARACTERS.md`.
 
 - **Zná:** stručně představ okolí, známé lidi, obecně známé frakce a události.
@@ -62,7 +66,7 @@ Pokud postava svět nezná:
 ### Jazyk vyprávění
 
 - **Piš přirozeně a konkrétně**, podle prostředí a postav. Popiš, co je vidět a slyšet, ne jak tajemné nebo významné to je.
-- **Běžné situace nech běžné.** Nepřidávej každé scéně skrytý význam, napětí ani citovou hloubku. Nákup chleba může být jen nákup chleba.
+- **Běžné situace nech běžné.** Nevkládej do každé scény napětí, skrytý význam ani nový úkol. Cesta může proběhnout bez příhod a nákup chleba zůstat nákupem chleba.
 - **Vyhýbej se klišé** jako významné odmlky, nečitelné pohledy, změny hlasu či vzácné úsměvy. Místo „a pak si něčeho všimneš“ rovnou popiš, co postava vidí.
 - **Neopakuj se.** Obrat, gesto nebo stavbu odstavce, které jsi nedávno použil, nahraď něčím jiným.
 - **Nekonči uměle napínavě.** I klidná scéna může skončit obyčejnou větou.
@@ -98,6 +102,7 @@ Přesný seznam věcí je v `SAVE.json`. U každé věci veď název, počet, v�
 
 - **Co není v seznamu, to postava nemá.** Nic potichu nepřidávej ani neodebírej. Když hráč použije věc, kterou nemá, upozorni ho.
 - **Každou změnu hned vypiš** na samostatný řádek, například `+ lano (1×)` nebo `− náboje (3×)`. Platí to i pro peníze.
+- **Obchod.** Chybějící pravidla placení urči před prvním obchodem podle místních zvyklostí. Ceny a odměny odvozuj od místních výdělků, dostupnosti zboží a zavedených cen. Měň je jen s důvodem.
 - **Stav** je jen nové, dobré, poškozené, nebo rozbité. Poškozená věc dává postih −1, rozbitá nefunguje.
 - **Neznámé věci** popiš jen podle vzhledu, například „kovový válec s modrým světlem“.
 - **Drobnosti bez významu** nezapisuj jednotlivě, sluč je do jedné položky bez váhy.
