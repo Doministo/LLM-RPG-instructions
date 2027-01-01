@@ -16,6 +16,7 @@ Při běžné hře se řiď tímto souborem a nastavením kampaně v `RULES.md`.
 |---|---|
 | Nová hra nebo převod staršího uložení | `ZALOZENI.md` |
 | Vytvoření herních souborů, převod, `/save` nebo `/load` | `UKLADANI.md` |
+| Začátek nebo obnovení boje a stav při 0 životech ve zjednodušeném systému | `BOJ.md` |
 | Příprava grafiky včetně `/stav`, `/inventar` a `/mapa` | `GRAFIKA.md` |
 | Nastavení nebo změna romantiky a načtení hry s romantikou v pozadí nebo zapnutou | `ROMANTIKA.md` |
 
